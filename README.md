@@ -4,5 +4,5 @@ End-to-end Power Query &amp; Excel Pivot Table dashboard analyzing 149K+ coffee 
 ## Pivot Table Analysis
 <img width="1917" height="680" alt="image" src="https://github.com/user-attachments/assets/1ad7b776-78fd-4208-ba08-45815b228d5d" />
 ### 📂 Project File
-[Download Coffee Shop Sales Analysis Excel Workbook](Coffee%20Shop-sales%20Analysis.xlsx)
+[Download Coffee Shop-sales Analysis Excel Workbook](Coffee%20Shop-sales%20Analysis.xlsx)
 
